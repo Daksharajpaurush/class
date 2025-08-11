@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+    </head>
+<body>
+    <img src="GLA_University_logo.png" height="200" >
+    <h1>
+        Uday Dixit
+    </h1>
+    <h1>
+        I am Student.
+    </h1>
+    <h1>
+        I am Styding in GLA.
+    </h1>
+    <h1>
+        Mail :-
+        uday.dixit_cs23@gla.ac.in
+    </h1>
+    <h2>Simple Survey Form</h2>
+    <form action="/submit-form" method="POST">
+        <label for="name">1. What is your name?</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="hobby">2. What is your favorite hobby?</label><br>
+        <input type="text" id="hobby" name="hobby" required><br><br>
+
+        <label for="languages">3. Which programming languages do you know?</label><br>
+        <select name="languages[]" id="languages" multiple size="4">
+            <option value="python">Python</option>
+            <option value="javascript">JavaScript</option>
+            <option value="java">Java</option>
+            <option value="csharp">C#</option>
+        </select><br><br>
+
+        <label for="foods">4. Which foods do you like?</label><br>
+        <select name="foods[]" id="foods" multiple size="4">
+            <option value="pizza">Pizza</option>
+            <option value="burger">Burger</option>
+            <option value="sushi">Sushi</option>
+            <option value="pasta">Pasta</option>
+        </select><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
